@@ -116,3 +116,5 @@ Here's an example of a package request for creating a package to add blocks that
 >     * reporter
 >     * sensing
 >     * 💬 Confirm with header: %&apos;header_text&apos; body: %&apos;body_text&apos; confirm: %&apos;confirm_text&apos; cancel: %&apos;cancel_text&apos;
+
+Once your package request is submitted, it will get the "package_request" label applied to it (assuming you correctly added "[pkg_req]" to your issue's title). During this time, other contributors may comment on your package request and make suggestions. Eventually, your package will be approved and the "package_approved" label will be applied to your package.
