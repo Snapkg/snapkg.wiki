@@ -1,4 +1,4 @@
-# How to help
+# How to contribute
 Below are just a few of the ways that you can help with the project:
 
 * **Package Development**
