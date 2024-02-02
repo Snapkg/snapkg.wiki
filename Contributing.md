@@ -99,6 +99,7 @@ You can submit a new package request on the Snapkg Github issue tracker. Be sure
 * **name**: The name of the package
 * **authors**: Yourself and any other package authors
 * **scope**: A description of the kinds of sources your package will provide
+* **javascript**: Whether you plan on using Javascript in your package
 * **sources**: A description of the sources that your package will provide. Include the block specs, type and categories where applicable.
 
 Here's an example of a package request for creating a package to add blocks that allow for the creation of custom dialog boxes:
@@ -107,6 +108,7 @@ Here's an example of a package request for creating a package to add blocks that
 > * **name**: dialog-boxes
 > * **authors**: elfin8er (maintainer/developer)
 > * **scope**: Blocks that allow developers to easily create custom popup dialog boxes
+> * **javascript**: yes
 > * **sources:**
 >   * **acknowledge:** Opens a dialog box with just a single button. Inputs to customize header, body, and button text. Returns 1 after the button is clicked.
 >     * reporter
@@ -117,4 +119,4 @@ Here's an example of a package request for creating a package to add blocks that
 >     * sensing
 >     * 💬 Confirm with header: %&apos;header_text&apos; body: %&apos;body_text&apos; confirm: %&apos;confirm_text&apos; cancel: %&apos;cancel_text&apos;
 
-Once your package request is submitted, it will get the "package_request" label applied to it (assuming you correctly added "[pkg_req]" to your issue's title). During this time, other contributors may comment on your package request and make suggestions. Eventually, your package will be approved and the "package_approved" label will be applied to your package.
+Once your package request is submitted, it will get the "package_request" label applied to it (assuming you correctly added "[pkg_req]" to your issue's title). During this time, other contributors may comment on your package request and make suggestions. Eventually, your package will be approved and the "package_approved" label will be applied to your package. Once your package is approved, a new Github repository will be created under the Snapkg org, and you and the other managers of your package will be given write-access to manage part of it. 
